@@ -1,137 +1,137 @@
 {
  "season": 2026,
  "list": "Hardcover Fiction",
- "weeks": 51,
- "latest_list": "2026-12-20",
+ "weeks": 52,
+ "latest_list": "2026-12-27",
  "latest_books": [
   {
    "rank": 1,
-   "title": "PROJECT HAIL MARY",
-   "author": "Andy Weir",
-   "publisher": "Ballantine",
-   "isbn13": "9798217374274",
-   "weeks_on_list": 18
-  },
-  {
-   "rank": 2,
    "title": "THE CALAMITY CLUB",
    "author": "Kathryn Stockett",
    "publisher": "Spiegel & Grau",
    "isbn13": "9781954118812",
-   "weeks_on_list": 31
+   "weeks_on_list": 32
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "A COURT OF SPLINTERED HARMONY",
    "author": "Sarah J. Maas",
    "publisher": "Bloomsbury",
    "isbn13": "9781639739134",
-   "weeks_on_list": 6
+   "weeks_on_list": 7
   },
   {
-   "rank": 4,
-   "title": "VINE OF HEARTS",
-   "author": "Julie Soto",
-   "publisher": "Forever",
-   "isbn13": "9781538771259",
-   "weeks_on_list": 1
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "title": "WHALE HARBOR",
    "author": "Mary Beth Keane",
    "publisher": "Scribner",
    "isbn13": "9781668224632",
-   "weeks_on_list": 4
+   "weeks_on_list": 5
   },
   {
-   "rank": 6,
-   "title": "THE FRENCH ILLUSION",
-   "author": "John Grisham",
-   "publisher": "Doubleday",
-   "isbn13": "9780385550543",
-   "weeks_on_list": 10
-  },
-  {
-   "rank": 7,
+   "rank": 4,
    "title": "DUNGEON CRAWLER CARL",
    "author": "Matt Dinniman",
    "publisher": "Ace",
    "isbn13": "9798217192199",
-   "weeks_on_list": 27
+   "weeks_on_list": 28
   },
   {
-   "rank": 8,
+   "rank": 5,
+   "title": "THE FRENCH ILLUSION",
+   "author": "John Grisham",
+   "publisher": "Doubleday",
+   "isbn13": "9780385550543",
+   "weeks_on_list": 11
+  },
+  {
+   "rank": 6,
+   "title": "THE FIRES OF DECEMBER",
+   "author": "Brandon Sanderson",
+   "publisher": "Tor",
+   "isbn13": "9781250462657",
+   "weeks_on_list": 1
+  },
+  {
+   "rank": 7,
    "title": "MAD MABEL",
    "author": "Sally Hepworth",
    "publisher": "St. Martin's",
    "isbn13": "9781250284549",
-   "weeks_on_list": 7
+   "weeks_on_list": 8
+  },
+  {
+   "rank": 8,
+   "title": "PROJECT HAIL MARY",
+   "author": "Andy Weir",
+   "publisher": "Ballantine",
+   "isbn13": "9798217374274",
+   "weeks_on_list": 19
   },
   {
    "rank": 9,
-   "title": "PECULIAR STARS",
-   "author": "Rebecca Yarros",
-   "publisher": "Montlake",
-   "isbn13": "9781662545634",
-   "weeks_on_list": 3
-  },
-  {
-   "rank": 10,
-   "title": "RED, WHITE & ROYAL BLUE: THE PRIVATE CORRESPONDENCE",
-   "author": "Casey McQuiston",
-   "publisher": "St. Martin's",
-   "isbn13": "9781250481801",
-   "weeks_on_list": 1
-  },
-  {
-   "rank": 11,
    "title": "THE PIRATE QUEEN",
    "author": "Ariel Lawhon",
    "publisher": "Doubleday",
    "isbn13": "9780385550345",
-   "weeks_on_list": 10
+   "weeks_on_list": 11
   },
   {
-   "rank": 12,
+   "rank": 10,
+   "title": "WHISTLER",
+   "author": "Ann Patchett",
+   "publisher": "Harper",
+   "isbn13": "9780063511637",
+   "weeks_on_list": 19
+  },
+  {
+   "rank": 11,
    "title": "YESTERYEAR",
    "author": "Caro Claire Burke",
    "publisher": "Knopf",
    "isbn13": "9780593804216",
-   "weeks_on_list": 31
+   "weeks_on_list": 32
   },
   {
-   "rank": 13,
-   "title": "THE DUNGEON ANARCHIST'S COOKBOOK",
-   "author": "Matt Dinniman",
-   "publisher": "Ace",
-   "isbn13": "9780593820285",
-   "weeks_on_list": 35
-  },
-  {
-   "rank": 14,
+   "rank": 12,
    "title": "THE WITCH",
    "author": "Freida McFadden",
    "publisher": "Poisoned Pen",
    "isbn13": "9781464249648",
-   "weeks_on_list": 9
+   "weeks_on_list": 10
   },
   {
-   "rank": 15,
+   "rank": 13,
+   "title": "PARTITA",
+   "author": "Barbara Kingsolver",
+   "publisher": "Harper",
+   "isbn13": "9780063577541",
+   "weeks_on_list": 7
+  },
+  {
+   "rank": 14,
    "title": "THRESHING DAY",
    "author": "Rebecca Yarros",
    "publisher": "Red Tower",
    "isbn13": "9781682818091",
-   "weeks_on_list": 10
+   "weeks_on_list": 11
+  },
+  {
+   "rank": 15,
+   "title": "THE CORRESPONDENT",
+   "author": "Virginia Evans",
+   "publisher": "Crown",
+   "isbn13": "9780593798430",
+   "weeks_on_list": 46
   }
  ],
- "total_titles": 241,
+ "total_titles": 242,
  "total_publishers": 69,
- "generated_at": "2026-12-10T18:42Z",
+ "generated_at": "2026-12-17T10:16Z",
  "publishers": [
   {
    "publisher": "Ace",
-   "appearances": 132,
+   "appearances": 133,
    "titles": 11,
    "books": [
     {
@@ -151,8 +151,8 @@
     {
      "title": "DUNGEON CRAWLER CARL",
      "author": "Matt Dinniman",
-     "weeks": 20,
-     "list_points": 123,
+     "weeks": 21,
+     "list_points": 135,
      "best_rank": 1
     },
     {
@@ -212,12 +212,12 @@
      "best_rank": 15
     }
    ],
-   "avg_rank": 10.77,
-   "list_points": 691,
-   "cumulative": 357,
+   "avg_rank": 10.71,
+   "list_points": 703,
+   "cumulative": 366,
    "weeks_at_1": 3,
    "best_rank": 1,
-   "share": 17.3,
+   "share": 17.1,
    "rank_cumulative": 1,
    "tied_cumulative": false,
    "rank_list_points": 1,
@@ -231,21 +231,21 @@
    "concentration": 19.5,
    "effective_titles": 5.1,
    "top_title": "CARL'S DOOMSDAY SCENARIO",
-   "author_concentration": 92.4,
+   "author_concentration": 92.5,
    "effective_authors": 1.1,
    "top_author": "Matt Dinniman",
    "prev_rank_cumulative": 1
   },
   {
    "publisher": "Crown",
-   "appearances": 44,
+   "appearances": 45,
    "titles": 3,
    "books": [
     {
      "title": "THE CORRESPONDENT",
      "author": "Virginia Evans",
-     "weeks": 38,
-     "list_points": 449,
+     "weeks": 39,
+     "list_points": 450,
      "best_rank": 1
     },
     {
@@ -263,9 +263,9 @@
      "best_rank": 2
     }
    ],
-   "avg_rank": 4.66,
-   "list_points": 499,
-   "cumulative": 325,
+   "avg_rank": 4.89,
+   "list_points": 500,
+   "cumulative": 326,
    "weeks_at_1": 9,
    "best_rank": 1,
    "share": 5.8,
@@ -289,14 +289,14 @@
   },
   {
    "publisher": "Knopf",
-   "appearances": 43,
+   "appearances": 44,
    "titles": 4,
    "books": [
     {
      "title": "YESTERYEAR",
      "author": "Caro Claire Burke",
-     "weeks": 31,
-     "list_points": 349,
+     "weeks": 32,
+     "list_points": 354,
      "best_rank": 1
     },
     {
@@ -321,9 +321,9 @@
      "best_rank": 4
     }
    ],
-   "avg_rank": 5.56,
-   "list_points": 449,
-   "cumulative": 288,
+   "avg_rank": 5.68,
+   "list_points": 454,
+   "cumulative": 292,
    "weeks_at_1": 7,
    "best_rank": 1,
    "share": 5.6,
@@ -335,19 +335,19 @@
    "tied_appearances": false,
    "rank_titles": 21,
    "tied_titles": true,
-   "rank_avg_rank": 9,
+   "rank_avg_rank": 10,
    "tied_avg_rank": false,
-   "concentration": 62.5,
+   "concentration": 62.8,
    "effective_titles": 1.6,
    "top_title": "YESTERYEAR",
-   "author_concentration": 62.5,
+   "author_concentration": 62.8,
    "effective_authors": 1.6,
    "top_author": "Caro Claire Burke",
    "prev_rank_cumulative": 3
   },
   {
    "publisher": "Doubleday",
-   "appearances": 46,
+   "appearances": 48,
    "titles": 7,
    "books": [
     {
@@ -360,8 +360,8 @@
     {
      "title": "THE FRENCH ILLUSION",
      "author": "John Grisham",
-     "weeks": 10,
-     "list_points": 111,
+     "weeks": 11,
+     "list_points": 122,
      "best_rank": 2
     },
     {
@@ -374,8 +374,8 @@
     {
      "title": "THE PIRATE QUEEN",
      "author": "Ariel Lawhon",
-     "weeks": 10,
-     "list_points": 54,
+     "weeks": 11,
+     "list_points": 61,
      "best_rank": 4
     },
     {
@@ -400,12 +400,12 @@
      "best_rank": 14
     }
    ],
-   "avg_rank": 7.43,
-   "list_points": 394,
-   "cumulative": 259,
+   "avg_rank": 7.42,
+   "list_points": 412,
+   "cumulative": 272,
    "weeks_at_1": 1,
    "best_rank": 1,
-   "share": 6.0,
+   "share": 6.2,
    "rank_cumulative": 4,
    "tied_cumulative": false,
    "rank_list_points": 4,
@@ -416,7 +416,7 @@
    "tied_titles": true,
    "rank_avg_rank": 25,
    "tied_avg_rank": false,
-   "concentration": 25.2,
+   "concentration": 25.1,
    "effective_titles": 4.0,
    "top_title": "THE WIDOW",
    "author_concentration": 43.8,
@@ -426,21 +426,21 @@
   },
   {
    "publisher": "Spiegel & Grau",
-   "appearances": 31,
+   "appearances": 32,
    "titles": 1,
    "books": [
     {
      "title": "THE CALAMITY CLUB",
      "author": "Kathryn Stockett",
-     "weeks": 31,
-     "list_points": 373,
+     "weeks": 32,
+     "list_points": 388,
      "best_rank": 1
     }
    ],
-   "avg_rank": 3.97,
-   "list_points": 373,
-   "cumulative": 245,
-   "weeks_at_1": 2,
+   "avg_rank": 3.88,
+   "list_points": 388,
+   "cumulative": 257,
+   "weeks_at_1": 3,
    "best_rank": 1,
    "share": 4.1,
    "rank_cumulative": 5,
@@ -463,21 +463,21 @@
   },
   {
    "publisher": "Harper",
-   "appearances": 34,
+   "appearances": 36,
    "titles": 6,
    "books": [
     {
      "title": "WHISTLER",
      "author": "Ann Patchett",
-     "weeks": 18,
-     "list_points": 198,
+     "weeks": 19,
+     "list_points": 204,
      "best_rank": 1
     },
     {
      "title": "PARTITA",
      "author": "Barbara Kingsolver",
-     "weeks": 6,
-     "list_points": 46,
+     "weeks": 7,
+     "list_points": 49,
      "best_rank": 4
     },
     {
@@ -509,26 +509,26 @@
      "best_rank": 10
     }
    ],
-   "avg_rank": 6.85,
-   "list_points": 311,
-   "cumulative": 199,
+   "avg_rank": 7.11,
+   "list_points": 320,
+   "cumulative": 205,
    "weeks_at_1": 2,
    "best_rank": 1,
-   "share": 4.4,
+   "share": 4.6,
    "rank_cumulative": 6,
    "tied_cumulative": false,
    "rank_list_points": 6,
    "tied_list_points": false,
    "rank_appearances": 6,
    "tied_appearances": false,
-   "rank_titles": 11,
+   "rank_titles": 12,
    "tied_titles": true,
-   "rank_avg_rank": 18,
+   "rank_avg_rank": 20,
    "tied_avg_rank": false,
-   "concentration": 44.1,
+   "concentration": 44.3,
    "effective_titles": 2.3,
    "top_title": "WHISTLER",
-   "author_concentration": 44.1,
+   "author_concentration": 44.3,
    "effective_authors": 2.3,
    "top_author": "Ann Patchett",
    "prev_rank_cumulative": 6
@@ -649,7 +649,7 @@
    "cumulative": 191,
    "weeks_at_1": 0,
    "best_rank": 2,
-   "share": 4.8,
+   "share": 4.7,
    "rank_cumulative": 7,
    "tied_cumulative": false,
    "rank_list_points": 7,
@@ -667,6 +667,78 @@
    "effective_authors": 2.0,
    "top_author": "James Patterson",
    "prev_rank_cumulative": 7
+  },
+  {
+   "publisher": "Red Tower",
+   "appearances": 20,
+   "titles": 6,
+   "books": [
+    {
+     "title": "THRESHING DAY",
+     "author": "Rebecca Yarros",
+     "weeks": 11,
+     "list_points": 116,
+     "best_rank": 1
+    },
+    {
+     "title": "RITES OF THE STARLING",
+     "author": "Devney Perry",
+     "weeks": 4,
+     "list_points": 36,
+     "best_rank": 1
+    },
+    {
+     "title": "THE WRATH GODS REAP",
+     "author": "Abigail Owen",
+     "weeks": 1,
+     "list_points": 11,
+     "best_rank": 5
+    },
+    {
+     "title": "RINGS OF FATE",
+     "author": "Melissa de la Cruz",
+     "weeks": 1,
+     "list_points": 9,
+     "best_rank": 7
+    },
+    {
+     "title": "FOURTH WING",
+     "author": "Rebecca Yarros",
+     "weeks": 2,
+     "list_points": 4,
+     "best_rank": 13
+    },
+    {
+     "title": "ONYX STORM",
+     "author": "Rebecca Yarros",
+     "weeks": 1,
+     "list_points": 1,
+     "best_rank": 15
+    }
+   ],
+   "avg_rank": 7.15,
+   "list_points": 177,
+   "cumulative": 143,
+   "weeks_at_1": 4,
+   "best_rank": 1,
+   "share": 2.6,
+   "rank_cumulative": 8,
+   "tied_cumulative": false,
+   "rank_list_points": 10,
+   "tied_list_points": false,
+   "rank_appearances": 11,
+   "tied_appearances": false,
+   "rank_titles": 12,
+   "tied_titles": true,
+   "rank_avg_rank": 21,
+   "tied_avg_rank": false,
+   "concentration": 47.8,
+   "effective_titles": 2.1,
+   "top_title": "THRESHING DAY",
+   "author_concentration": 51.5,
+   "effective_authors": 1.9,
+   "top_author": "Rebecca Yarros",
+   "prev_rank_cumulative": 8
   },
   {
    "publisher": "Forever",
@@ -721,14 +793,14 @@
    "cumulative": 141,
    "weeks_at_1": 1,
    "best_rank": 1,
-   "share": 3.3,
-   "rank_cumulative": 8,
-   "tied_cumulative": true,
+   "share": 3.2,
+   "rank_cumulative": 9,
+   "tied_cumulative": false,
    "rank_list_points": 9,
    "tied_list_points": false,
    "rank_appearances": 8,
    "tied_appearances": false,
-   "rank_titles": 11,
+   "rank_titles": 12,
    "tied_titles": true,
    "rank_avg_rank": 41,
    "tied_avg_rank": false,
@@ -738,78 +810,6 @@
    "author_concentration": 42.9,
    "effective_authors": 2.3,
    "top_author": "Abby Jimenez",
-   "prev_rank_cumulative": 9
-  },
-  {
-   "publisher": "Red Tower",
-   "appearances": 19,
-   "titles": 6,
-   "books": [
-    {
-     "title": "THRESHING DAY",
-     "author": "Rebecca Yarros",
-     "weeks": 10,
-     "list_points": 114,
-     "best_rank": 1
-    },
-    {
-     "title": "RITES OF THE STARLING",
-     "author": "Devney Perry",
-     "weeks": 4,
-     "list_points": 36,
-     "best_rank": 1
-    },
-    {
-     "title": "THE WRATH GODS REAP",
-     "author": "Abigail Owen",
-     "weeks": 1,
-     "list_points": 11,
-     "best_rank": 5
-    },
-    {
-     "title": "RINGS OF FATE",
-     "author": "Melissa de la Cruz",
-     "weeks": 1,
-     "list_points": 9,
-     "best_rank": 7
-    },
-    {
-     "title": "FOURTH WING",
-     "author": "Rebecca Yarros",
-     "weeks": 2,
-     "list_points": 4,
-     "best_rank": 13
-    },
-    {
-     "title": "ONYX STORM",
-     "author": "Rebecca Yarros",
-     "weeks": 1,
-     "list_points": 1,
-     "best_rank": 15
-    }
-   ],
-   "avg_rank": 6.79,
-   "list_points": 175,
-   "cumulative": 141,
-   "weeks_at_1": 4,
-   "best_rank": 1,
-   "share": 2.5,
-   "rank_cumulative": 8,
-   "tied_cumulative": true,
-   "rank_list_points": 10,
-   "tied_list_points": false,
-   "rank_appearances": 11,
-   "tied_appearances": false,
-   "rank_titles": 11,
-   "tied_titles": true,
-   "rank_avg_rank": 17,
-   "tied_avg_rank": false,
-   "concentration": 47.4,
-   "effective_titles": 2.1,
-   "top_title": "THRESHING DAY",
-   "author_concentration": 51.1,
-   "effective_authors": 2.0,
-   "top_author": "Rebecca Yarros",
    "prev_rank_cumulative": 8
   },
   {
@@ -907,7 +907,7 @@
   },
   {
    "publisher": "Ballantine",
-   "appearances": 21,
+   "appearances": 22,
    "titles": 9,
    "books": [
     {
@@ -927,8 +927,8 @@
     {
      "title": "PROJECT HAIL MARY",
      "author": "Andy Weir",
-     "weeks": 1,
-     "list_points": 15,
+     "weeks": 2,
+     "list_points": 23,
      "best_rank": 1
     },
     {
@@ -974,12 +974,12 @@
      "best_rank": 14
     }
    ],
-   "avg_rank": 8.52,
-   "list_points": 157,
-   "cumulative": 117,
+   "avg_rank": 8.5,
+   "list_points": 165,
+   "cumulative": 122,
    "weeks_at_1": 1,
    "best_rank": 1,
-   "share": 2.7,
+   "share": 2.8,
    "rank_cumulative": 11,
    "tied_cumulative": false,
    "rank_list_points": 11,
@@ -988,26 +988,26 @@
    "tied_appearances": false,
    "rank_titles": 4,
    "tied_titles": true,
-   "rank_avg_rank": 45,
-   "tied_avg_rank": false,
-   "concentration": 26.4,
-   "effective_titles": 3.8,
+   "rank_avg_rank": 43,
+   "tied_avg_rank": true,
+   "concentration": 25.1,
+   "effective_titles": 4.0,
    "top_title": "HOLLOW BONES",
-   "author_concentration": 27.3,
-   "effective_authors": 3.7,
+   "author_concentration": 26.2,
+   "effective_authors": 3.8,
    "top_author": "Jodi Picoult",
-   "prev_rank_cumulative": 12
+   "prev_rank_cumulative": 11
   },
   {
    "publisher": "Poisoned Pen",
-   "appearances": 17,
+   "appearances": 18,
    "titles": 3,
    "books": [
     {
      "title": "THE WITCH",
      "author": "Freida McFadden",
-     "weeks": 9,
-     "list_points": 84,
+     "weeks": 10,
+     "list_points": 88,
      "best_rank": 1
     },
     {
@@ -1025,12 +1025,12 @@
      "best_rank": 10
     }
    ],
-   "avg_rank": 7.88,
-   "list_points": 138,
-   "cumulative": 109,
+   "avg_rank": 8.11,
+   "list_points": 142,
+   "cumulative": 112,
    "weeks_at_1": 1,
    "best_rank": 1,
-   "share": 2.2,
+   "share": 2.3,
    "rank_cumulative": 12,
    "tied_cumulative": false,
    "rank_list_points": 12,
@@ -1039,34 +1039,34 @@
    "tied_appearances": false,
    "rank_titles": 26,
    "tied_titles": true,
-   "rank_avg_rank": 29,
+   "rank_avg_rank": 35,
    "tied_avg_rank": false,
-   "concentration": 47.4,
+   "concentration": 48.2,
    "effective_titles": 2.1,
    "top_title": "THE WITCH",
    "author_concentration": 100.0,
    "effective_authors": 1.0,
    "top_author": "Freida McFadden",
-   "prev_rank_cumulative": 11
+   "prev_rank_cumulative": 12
   },
   {
    "publisher": "Scribner",
-   "appearances": 16,
+   "appearances": 17,
    "titles": 6,
    "books": [
+    {
+     "title": "WHALE HARBOR",
+     "author": "Mary Beth Keane",
+     "weeks": 5,
+     "list_points": 47,
+     "best_rank": 3
+    },
     {
      "title": "THE FIRST TIME I SAW HIM",
      "author": "Laura Dave",
      "weeks": 5,
      "list_points": 38,
      "best_rank": 2
-    },
-    {
-     "title": "WHALE HARBOR",
-     "author": "Mary Beth Keane",
-     "weeks": 4,
-     "list_points": 34,
-     "best_rank": 5
     },
     {
      "title": "OTHER WORLDS THAN THESE",
@@ -1097,29 +1097,129 @@
      "best_rank": 12
     }
    ],
-   "avg_rank": 8.19,
-   "list_points": 125,
-   "cumulative": 88,
+   "avg_rank": 7.88,
+   "list_points": 138,
+   "cumulative": 98,
    "weeks_at_1": 0,
    "best_rank": 2,
-   "share": 2.1,
+   "share": 2.2,
    "rank_cumulative": 13,
    "tied_cumulative": false,
    "rank_list_points": 14,
    "tied_list_points": false,
    "rank_appearances": 14,
    "tied_appearances": false,
-   "rank_titles": 11,
+   "rank_titles": 12,
    "tied_titles": true,
-   "rank_avg_rank": 36,
+   "rank_avg_rank": 29,
    "tied_avg_rank": false,
-   "concentration": 22.4,
-   "effective_titles": 4.5,
-   "top_title": "THE FIRST TIME I SAW HIM",
-   "author_concentration": 22.4,
-   "effective_authors": 4.5,
-   "top_author": "Laura Dave",
-   "prev_rank_cumulative": 14
+   "concentration": 23.9,
+   "effective_titles": 4.2,
+   "top_title": "WHALE HARBOR",
+   "author_concentration": 23.9,
+   "effective_authors": 4.2,
+   "top_author": "Mary Beth Keane",
+   "prev_rank_cumulative": 13
+  },
+  {
+   "publisher": "St. Martin's",
+   "appearances": 19,
+   "titles": 10,
+   "books": [
+    {
+     "title": "MAD MABEL",
+     "author": "Sally Hepworth",
+     "weeks": 8,
+     "list_points": 40,
+     "best_rank": 7
+    },
+    {
+     "title": "THE FINAL TARGET",
+     "author": "Nora Roberts",
+     "weeks": 2,
+     "list_points": 18,
+     "best_rank": 3
+    },
+    {
+     "title": "BIRTH OF THE WITCH",
+     "author": "Nora Roberts",
+     "weeks": 1,
+     "list_points": 14,
+     "best_rank": 2
+    },
+    {
+     "title": "STOLEN IN DEATH",
+     "author": "J.D. Robb",
+     "weeks": 1,
+     "list_points": 14,
+     "best_rank": 2
+    },
+    {
+     "title": "DAUGHTER OF EGYPT",
+     "author": "Marie Benedict",
+     "weeks": 1,
+     "list_points": 11,
+     "best_rank": 5
+    },
+    {
+     "title": "ROAD TRIP",
+     "author": "Mary Kay Andrews",
+     "weeks": 1,
+     "list_points": 11,
+     "best_rank": 5
+    },
+    {
+     "title": "FURY IN DEATH",
+     "author": "J.D. Robb",
+     "weeks": 1,
+     "list_points": 10,
+     "best_rank": 6
+    },
+    {
+     "title": "LADY TREMAINE",
+     "author": "Rachel Hochhauser",
+     "weeks": 2,
+     "list_points": 9,
+     "best_rank": 8
+    },
+    {
+     "title": "RED, WHITE & ROYAL BLUE: THE PRIVATE CORRESPONDENCE",
+     "author": "Casey McQuiston",
+     "weeks": 1,
+     "list_points": 6,
+     "best_rank": 10
+    },
+    {
+     "title": "THE SHIPPERS",
+     "author": "Katherine Center",
+     "weeks": 1,
+     "list_points": 6,
+     "best_rank": 10
+    }
+   ],
+   "avg_rank": 8.68,
+   "list_points": 139,
+   "cumulative": 89,
+   "weeks_at_1": 0,
+   "best_rank": 2,
+   "share": 2.4,
+   "rank_cumulative": 14,
+   "tied_cumulative": false,
+   "rank_list_points": 13,
+   "tied_list_points": false,
+   "rank_appearances": 12,
+   "tied_appearances": false,
+   "rank_titles": 3,
+   "tied_titles": false,
+   "rank_avg_rank": 47,
+   "tied_avg_rank": false,
+   "concentration": 14.5,
+   "effective_titles": 6.9,
+   "top_title": "MAD MABEL",
+   "author_concentration": 18.6,
+   "effective_authors": 5.4,
+   "top_author": "Sally Hepworth",
+   "prev_rank_cumulative": 15
   },
   {
    "publisher": "Grand Central",
@@ -1188,8 +1288,8 @@
    "cumulative": 85,
    "weeks_at_1": 1,
    "best_rank": 1,
-   "share": 2.0,
-   "rank_cumulative": 14,
+   "share": 1.9,
+   "rank_cumulative": 15,
    "tied_cumulative": false,
    "rank_list_points": 16,
    "tied_list_points": false,
@@ -1205,107 +1305,7 @@
    "author_concentration": 32.4,
    "effective_authors": 3.1,
    "top_author": "David Baldacci",
-   "prev_rank_cumulative": 13
-  },
-  {
-   "publisher": "St. Martin's",
-   "appearances": 18,
-   "titles": 10,
-   "books": [
-    {
-     "title": "MAD MABEL",
-     "author": "Sally Hepworth",
-     "weeks": 7,
-     "list_points": 31,
-     "best_rank": 7
-    },
-    {
-     "title": "THE FINAL TARGET",
-     "author": "Nora Roberts",
-     "weeks": 2,
-     "list_points": 18,
-     "best_rank": 3
-    },
-    {
-     "title": "BIRTH OF THE WITCH",
-     "author": "Nora Roberts",
-     "weeks": 1,
-     "list_points": 14,
-     "best_rank": 2
-    },
-    {
-     "title": "STOLEN IN DEATH",
-     "author": "J.D. Robb",
-     "weeks": 1,
-     "list_points": 14,
-     "best_rank": 2
-    },
-    {
-     "title": "DAUGHTER OF EGYPT",
-     "author": "Marie Benedict",
-     "weeks": 1,
-     "list_points": 11,
-     "best_rank": 5
-    },
-    {
-     "title": "ROAD TRIP",
-     "author": "Mary Kay Andrews",
-     "weeks": 1,
-     "list_points": 11,
-     "best_rank": 5
-    },
-    {
-     "title": "FURY IN DEATH",
-     "author": "J.D. Robb",
-     "weeks": 1,
-     "list_points": 10,
-     "best_rank": 6
-    },
-    {
-     "title": "LADY TREMAINE",
-     "author": "Rachel Hochhauser",
-     "weeks": 2,
-     "list_points": 9,
-     "best_rank": 8
-    },
-    {
-     "title": "RED, WHITE & ROYAL BLUE: THE PRIVATE CORRESPONDENCE",
-     "author": "Casey McQuiston",
-     "weeks": 1,
-     "list_points": 6,
-     "best_rank": 10
-    },
-    {
-     "title": "THE SHIPPERS",
-     "author": "Katherine Center",
-     "weeks": 1,
-     "list_points": 6,
-     "best_rank": 10
-    }
-   ],
-   "avg_rank": 8.78,
-   "list_points": 130,
-   "cumulative": 83,
-   "weeks_at_1": 0,
-   "best_rank": 2,
-   "share": 2.4,
-   "rank_cumulative": 15,
-   "tied_cumulative": true,
-   "rank_list_points": 13,
-   "tied_list_points": false,
-   "rank_appearances": 12,
-   "tied_appearances": false,
-   "rank_titles": 3,
-   "tied_titles": false,
-   "rank_avg_rank": 47,
-   "tied_avg_rank": false,
-   "concentration": 12.9,
-   "effective_titles": 7.8,
-   "top_title": "MAD MABEL",
-   "author_concentration": 17.5,
-   "effective_authors": 5.7,
-   "top_author": "Nora Roberts",
-   "prev_rank_cumulative": 16
+   "prev_rank_cumulative": 14
   },
   {
    "publisher": "Avon",
@@ -1360,14 +1360,14 @@
    "cumulative": 83,
    "weeks_at_1": 2,
    "best_rank": 1,
-   "share": 2.0,
-   "rank_cumulative": 15,
-   "tied_cumulative": true,
+   "share": 1.9,
+   "rank_cumulative": 16,
+   "tied_cumulative": false,
    "rank_list_points": 15,
    "tied_list_points": false,
    "rank_appearances": 15,
    "tied_appearances": true,
-   "rank_titles": 11,
+   "rank_titles": 12,
    "tied_titles": true,
    "rank_avg_rank": 38,
    "tied_avg_rank": false,
@@ -1377,7 +1377,44 @@
    "author_concentration": 42.6,
    "effective_authors": 2.3,
    "top_author": "Alex Aster",
-   "prev_rank_cumulative": 14
+   "prev_rank_cumulative": 15
+  },
+  {
+   "publisher": "Bloomsbury",
+   "appearances": 7,
+   "titles": 1,
+   "books": [
+    {
+     "title": "A COURT OF SPLINTERED HARMONY",
+     "author": "Sarah J. Maas",
+     "weeks": 7,
+     "list_points": 99,
+     "best_rank": 1
+    }
+   ],
+   "avg_rank": 1.86,
+   "list_points": 99,
+   "cumulative": 70,
+   "weeks_at_1": 4,
+   "best_rank": 1,
+   "share": 0.9,
+   "rank_cumulative": 17,
+   "tied_cumulative": false,
+   "rank_list_points": 17,
+   "tied_list_points": false,
+   "rank_appearances": 27,
+   "tied_appearances": true,
+   "rank_titles": 46,
+   "tied_titles": true,
+   "rank_avg_rank": 2,
+   "tied_avg_rank": false,
+   "concentration": 100.0,
+   "effective_titles": 1.0,
+   "top_title": "A COURT OF SPLINTERED HARMONY",
+   "author_concentration": 100.0,
+   "effective_authors": 1.0,
+   "top_author": "Sarah J. Maas",
+   "prev_rank_cumulative": 19
   },
   {
    "publisher": "Delacorte",
@@ -1447,7 +1484,7 @@
    "weeks_at_1": 0,
    "best_rank": 2,
    "share": 1.4,
-   "rank_cumulative": 17,
+   "rank_cumulative": 18,
    "tied_cumulative": true,
    "rank_list_points": 19,
    "tied_list_points": false,
@@ -1490,8 +1527,8 @@
    "cumulative": 60,
    "weeks_at_1": 0,
    "best_rank": 3,
-   "share": 1.6,
-   "rank_cumulative": 17,
+   "share": 1.5,
+   "rank_cumulative": 18,
    "tied_cumulative": true,
    "rank_list_points": 20,
    "tied_list_points": false,
@@ -1499,7 +1536,7 @@
    "tied_appearances": false,
    "rank_titles": 33,
    "tied_titles": true,
-   "rank_avg_rank": 49,
+   "rank_avg_rank": 50,
    "tied_avg_rank": false,
    "concentration": 93.0,
    "effective_titles": 1.1,
@@ -1508,43 +1545,6 @@
    "effective_authors": 1.1,
    "top_author": "Alice Feeney",
    "prev_rank_cumulative": 17
-  },
-  {
-   "publisher": "Bloomsbury",
-   "appearances": 6,
-   "titles": 1,
-   "books": [
-    {
-     "title": "A COURT OF SPLINTERED HARMONY",
-     "author": "Sarah J. Maas",
-     "weeks": 6,
-     "list_points": 85,
-     "best_rank": 1
-    }
-   ],
-   "avg_rank": 1.83,
-   "list_points": 85,
-   "cumulative": 59,
-   "weeks_at_1": 4,
-   "best_rank": 1,
-   "share": 0.8,
-   "rank_cumulative": 19,
-   "tied_cumulative": false,
-   "rank_list_points": 18,
-   "tied_list_points": false,
-   "rank_appearances": 29,
-   "tied_appearances": true,
-   "rank_titles": 46,
-   "tied_titles": true,
-   "rank_avg_rank": 2,
-   "tied_avg_rank": false,
-   "concentration": 100.0,
-   "effective_titles": 1.0,
-   "top_title": "A COURT OF SPLINTERED HARMONY",
-   "author_concentration": 100.0,
-   "effective_authors": 1.0,
-   "top_author": "Sarah J. Maas",
-   "prev_rank_cumulative": 22
   },
   {
    "publisher": "Little, Brown and JVL",
@@ -1581,7 +1581,7 @@
    "author_concentration": 100.0,
    "effective_authors": 1.0,
    "top_author": "Viola Davis",
-   "prev_rank_cumulative": 19
+   "prev_rank_cumulative": 20
   },
   {
    "publisher": "Berkley",
@@ -1611,7 +1611,7 @@
    "share": 1.3,
    "rank_cumulative": 21,
    "tied_cumulative": false,
-   "rank_list_points": 17,
+   "rank_list_points": 18,
    "tied_list_points": false,
    "rank_appearances": 21,
    "tied_appearances": true,
@@ -1625,7 +1625,7 @@
    "author_concentration": 78.1,
    "effective_authors": 1.3,
    "top_author": "Carley Fortune",
-   "prev_rank_cumulative": 20
+   "prev_rank_cumulative": 21
   },
   {
    "publisher": "Atria",
@@ -1687,7 +1687,7 @@
    "tied_list_points": false,
    "rank_appearances": 21,
    "tied_appearances": true,
-   "rank_titles": 11,
+   "rank_titles": 12,
    "tied_titles": true,
    "rank_avg_rank": 39,
    "tied_avg_rank": false,
@@ -1697,7 +1697,7 @@
    "author_concentration": 18.2,
    "effective_authors": 5.5,
    "top_author": "Lisa Jewell",
-   "prev_rank_cumulative": 21
+   "prev_rank_cumulative": 22
   },
   {
    "publisher": "Morrow",
@@ -1863,7 +1863,7 @@
    "tied_appearances": true,
    "rank_titles": 26,
    "tied_titles": true,
-   "rank_avg_rank": 35,
+   "rank_avg_rank": 36,
    "tied_avg_rank": false,
    "concentration": 44.3,
    "effective_titles": 2.3,
@@ -1933,7 +1933,7 @@
    "tied_list_points": false,
    "rank_appearances": 18,
    "tied_appearances": true,
-   "rank_titles": 11,
+   "rank_titles": 12,
    "tied_titles": true,
    "rank_avg_rank": 62,
    "tied_avg_rank": false,
@@ -2004,6 +2004,85 @@
    "prev_rank_cumulative": 27
   },
   {
+   "publisher": "Tor",
+   "appearances": 7,
+   "titles": 7,
+   "books": [
+    {
+     "title": "ISLES OF THE EMBERDARK",
+     "author": "Brandon Sanderson",
+     "weeks": 1,
+     "list_points": 11,
+     "best_rank": 5
+    },
+    {
+     "title": "THE FIRES OF DECEMBER",
+     "author": "Brandon Sanderson",
+     "weeks": 1,
+     "list_points": 10,
+     "best_rank": 6
+    },
+    {
+     "title": "WE BURNED SO BRIGHT",
+     "author": "TJ Klune",
+     "weeks": 1,
+     "list_points": 10,
+     "best_rank": 6
+    },
+    {
+     "title": "PLATFORM DECAY",
+     "author": "Martha Wells",
+     "weeks": 1,
+     "list_points": 8,
+     "best_rank": 8
+    },
+    {
+     "title": "THIS KINGDOM WILL NOT KILL ME",
+     "author": "Ilona Andrews",
+     "weeks": 1,
+     "list_points": 6,
+     "best_rank": 10
+    },
+    {
+     "title": "VICTORIOUS",
+     "author": "V.E. Schwab",
+     "weeks": 1,
+     "list_points": 2,
+     "best_rank": 14
+    },
+    {
+     "title": "THE RED WINTER",
+     "author": "Cameron Sullivan",
+     "weeks": 1,
+     "list_points": 1,
+     "best_rank": 15
+    }
+   ],
+   "avg_rank": 9.14,
+   "list_points": 48,
+   "cumulative": 36,
+   "weeks_at_1": 0,
+   "best_rank": 5,
+   "share": 0.9,
+   "rank_cumulative": 28,
+   "tied_cumulative": true,
+   "rank_list_points": 29,
+   "tied_list_points": false,
+   "rank_appearances": 27,
+   "tied_appearances": true,
+   "rank_titles": 8,
+   "tied_titles": true,
+   "rank_avg_rank": 49,
+   "tied_avg_rank": false,
+   "concentration": 18.5,
+   "effective_titles": 5.4,
+   "top_title": "ISLES OF THE EMBERDARK",
+   "author_concentration": 28.0,
+   "effective_authors": 3.6,
+   "top_author": "Brandon Sanderson",
+   "prev_rank_cumulative": 33
+  },
+  {
    "publisher": "MIRA",
    "appearances": 5,
    "titles": 5,
@@ -2049,10 +2128,10 @@
    "cumulative": 36,
    "weeks_at_1": 0,
    "best_rank": 2,
-   "share": 0.7,
+   "share": 0.6,
    "rank_cumulative": 28,
-   "tied_cumulative": false,
-   "rank_list_points": 29,
+   "tied_cumulative": true,
+   "rank_list_points": 30,
    "tied_list_points": true,
    "rank_appearances": 32,
    "tied_appearances": true,
@@ -2122,13 +2201,13 @@
    "weeks_at_1": 0,
    "best_rank": 5,
    "share": 0.8,
-   "rank_cumulative": 29,
+   "rank_cumulative": 30,
    "tied_cumulative": true,
    "rank_list_points": 28,
    "tied_list_points": false,
-   "rank_appearances": 29,
-   "tied_appearances": true,
-   "rank_titles": 11,
+   "rank_appearances": 31,
+   "tied_appearances": false,
+   "rank_titles": 12,
    "tied_titles": true,
    "rank_avg_rank": 22,
    "tied_avg_rank": false,
@@ -2158,10 +2237,10 @@
    "cumulative": 35,
    "weeks_at_1": 0,
    "best_rank": 4,
-   "share": 0.7,
-   "rank_cumulative": 29,
+   "share": 0.6,
+   "rank_cumulative": 30,
    "tied_cumulative": true,
-   "rank_list_points": 31,
+   "rank_list_points": 32,
    "tied_list_points": true,
    "rank_appearances": 32,
    "tied_appearances": true,
@@ -2203,9 +2282,9 @@
    "weeks_at_1": 1,
    "best_rank": 1,
    "share": 0.5,
-   "rank_cumulative": 31,
+   "rank_cumulative": 32,
    "tied_cumulative": true,
-   "rank_list_points": 36,
+   "rank_list_points": 37,
    "tied_list_points": true,
    "rank_appearances": 37,
    "tied_appearances": true,
@@ -2261,7 +2340,7 @@
    "weeks_at_1": 0,
    "best_rank": 3,
    "share": 0.5,
-   "rank_cumulative": 31,
+   "rank_cumulative": 32,
    "tied_cumulative": true,
    "rank_list_points": 40,
    "tied_list_points": false,
@@ -2304,10 +2383,10 @@
    "cumulative": 28,
    "weeks_at_1": 2,
    "best_rank": 1,
-   "share": 0.7,
-   "rank_cumulative": 33,
+   "share": 0.6,
+   "rank_cumulative": 34,
    "tied_cumulative": true,
-   "rank_list_points": 31,
+   "rank_list_points": 32,
    "tied_list_points": true,
    "rank_appearances": 32,
    "tied_appearances": true,
@@ -2362,10 +2441,10 @@
    "cumulative": 28,
    "weeks_at_1": 0,
    "best_rank": 2,
-   "share": 0.7,
-   "rank_cumulative": 33,
+   "share": 0.6,
+   "rank_cumulative": 34,
    "tied_cumulative": true,
-   "rank_list_points": 34,
+   "rank_list_points": 35,
    "tied_list_points": false,
    "rank_appearances": 32,
    "tied_appearances": true,
@@ -2379,78 +2458,6 @@
    "author_concentration": 62.9,
    "effective_authors": 1.6,
    "top_author": "Sable Sorensen",
-   "prev_rank_cumulative": 33
-  },
-  {
-   "publisher": "Tor",
-   "appearances": 6,
-   "titles": 6,
-   "books": [
-    {
-     "title": "ISLES OF THE EMBERDARK",
-     "author": "Brandon Sanderson",
-     "weeks": 1,
-     "list_points": 11,
-     "best_rank": 5
-    },
-    {
-     "title": "WE BURNED SO BRIGHT",
-     "author": "TJ Klune",
-     "weeks": 1,
-     "list_points": 10,
-     "best_rank": 6
-    },
-    {
-     "title": "PLATFORM DECAY",
-     "author": "Martha Wells",
-     "weeks": 1,
-     "list_points": 8,
-     "best_rank": 8
-    },
-    {
-     "title": "THIS KINGDOM WILL NOT KILL ME",
-     "author": "Ilona Andrews",
-     "weeks": 1,
-     "list_points": 6,
-     "best_rank": 10
-    },
-    {
-     "title": "VICTORIOUS",
-     "author": "V.E. Schwab",
-     "weeks": 1,
-     "list_points": 2,
-     "best_rank": 14
-    },
-    {
-     "title": "THE RED WINTER",
-     "author": "Cameron Sullivan",
-     "weeks": 1,
-     "list_points": 1,
-     "best_rank": 15
-    }
-   ],
-   "avg_rank": 9.67,
-   "list_points": 38,
-   "cumulative": 28,
-   "weeks_at_1": 0,
-   "best_rank": 5,
-   "share": 0.8,
-   "rank_cumulative": 33,
-   "tied_cumulative": true,
-   "rank_list_points": 36,
-   "tied_list_points": true,
-   "rank_appearances": 29,
-   "tied_appearances": true,
-   "rank_titles": 11,
-   "tied_titles": true,
-   "rank_avg_rank": 52,
-   "tied_avg_rank": false,
-   "concentration": 22.6,
-   "effective_titles": 4.4,
-   "top_title": "ISLES OF THE EMBERDARK",
-   "author_concentration": 22.6,
-   "effective_authors": 4.4,
-   "top_author": "Brandon Sanderson",
    "prev_rank_cumulative": 33
   },
   {
@@ -2486,7 +2493,7 @@
    "weeks_at_1": 0,
    "best_rank": 2,
    "share": 0.5,
-   "rank_cumulative": 33,
+   "rank_cumulative": 34,
    "tied_cumulative": true,
    "rank_list_points": 39,
    "tied_list_points": false,
@@ -2494,7 +2501,7 @@
    "tied_appearances": true,
    "rank_titles": 26,
    "tied_titles": true,
-   "rank_avg_rank": 19,
+   "rank_avg_rank": 17,
    "tied_avg_rank": true,
    "concentration": 38.1,
    "effective_titles": 2.6,
@@ -2529,10 +2536,10 @@
    "cumulative": 26,
    "weeks_at_1": 0,
    "best_rank": 4,
-   "share": 0.7,
+   "share": 0.6,
    "rank_cumulative": 37,
    "tied_cumulative": false,
-   "rank_list_points": 35,
+   "rank_list_points": 36,
    "tied_list_points": false,
    "rank_appearances": 32,
    "tied_appearances": true,
@@ -2611,7 +2618,7 @@
    "share": 1.0,
    "rank_cumulative": 38,
    "tied_cumulative": true,
-   "rank_list_points": 29,
+   "rank_list_points": 30,
    "tied_list_points": true,
    "rank_appearances": 23,
    "tied_appearances": true,
@@ -2662,7 +2669,7 @@
    "share": 0.9,
    "rank_cumulative": 38,
    "tied_cumulative": true,
-   "rank_list_points": 33,
+   "rank_list_points": 34,
    "tied_list_points": false,
    "rank_appearances": 27,
    "tied_appearances": true,
@@ -2720,7 +2727,7 @@
    "share": 0.5,
    "rank_cumulative": 38,
    "tied_cumulative": true,
-   "rank_list_points": 36,
+   "rank_list_points": 37,
    "tied_list_points": true,
    "rank_appearances": 37,
    "tied_appearances": true,
@@ -2771,7 +2778,7 @@
    "author_concentration": 100.0,
    "effective_authors": 1.0,
    "top_author": "Rebecca Yarros",
-   "prev_rank_cumulative": 42
+   "prev_rank_cumulative": 41
   },
   {
    "publisher": "Bantam",
@@ -2815,7 +2822,7 @@
    "author_concentration": 71.3,
    "effective_authors": 1.4,
    "top_author": "Lee Child",
-   "prev_rank_cumulative": 41
+   "prev_rank_cumulative": 42
   },
   {
    "publisher": "Park Row",
@@ -2844,7 +2851,7 @@
    "tied_appearances": true,
    "rank_titles": 46,
    "tied_titles": true,
-   "rank_avg_rank": 51,
+   "rank_avg_rank": 52,
    "tied_avg_rank": false,
    "concentration": 100.0,
    "effective_titles": 1.0,
@@ -2852,7 +2859,7 @@
    "author_concentration": 100.0,
    "effective_authors": 1.0,
    "top_author": "Mary Kubica",
-   "prev_rank_cumulative": 42
+   "prev_rank_cumulative": 43
   },
   {
    "publisher": "Cardinal",
@@ -3043,7 +3050,7 @@
    "tied_appearances": true,
    "rank_titles": 46,
    "tied_titles": true,
-   "rank_avg_rank": 10,
+   "rank_avg_rank": 9,
    "tied_avg_rank": false,
    "concentration": 100.0,
    "effective_titles": 1.0,
@@ -3087,7 +3094,7 @@
    "tied_appearances": true,
    "rank_titles": 33,
    "tied_titles": true,
-   "rank_avg_rank": 19,
+   "rank_avg_rank": 17,
    "tied_avg_rank": true,
    "concentration": 55.6,
    "effective_titles": 1.8,
@@ -3256,7 +3263,7 @@
    "tied_appearances": true,
    "rank_titles": 26,
    "tied_titles": true,
-   "rank_avg_rank": 50,
+   "rank_avg_rank": 51,
    "tied_avg_rank": false,
    "concentration": 45.5,
    "effective_titles": 2.2,
@@ -3691,7 +3698,7 @@
    "tied_appearances": true,
    "rank_titles": 46,
    "tied_titles": true,
-   "rank_avg_rank": 19,
+   "rank_avg_rank": 17,
    "tied_avg_rank": true,
    "concentration": 100.0,
    "effective_titles": 1.0,
@@ -3892,28 +3899,28 @@
    "title": "THE CORRESPONDENT",
    "author": "Virginia Evans",
    "publisher": "Crown",
-   "weeks": 38,
-   "list_points": 449,
+   "weeks": 39,
+   "list_points": 450,
    "best_rank": 1,
    "weeks_at_1": 8,
    "first_week": "2026-01-04",
-   "last_week": "2026-09-20",
-   "last_rank": 12,
+   "last_week": "2026-12-27",
+   "last_rank": 15,
    "rank": 1,
    "tied": false,
-   "on_latest": false
+   "on_latest": true
   },
   {
    "title": "THE CALAMITY CLUB",
    "author": "Kathryn Stockett",
    "publisher": "Spiegel & Grau",
-   "weeks": 31,
-   "list_points": 373,
+   "weeks": 32,
+   "list_points": 388,
    "best_rank": 1,
-   "weeks_at_1": 2,
+   "weeks_at_1": 3,
    "first_week": "2026-05-24",
-   "last_week": "2026-12-20",
-   "last_rank": 2,
+   "last_week": "2026-12-27",
+   "last_rank": 1,
    "rank": 2,
    "tied": false,
    "on_latest": true
@@ -3922,13 +3929,13 @@
    "title": "YESTERYEAR",
    "author": "Caro Claire Burke",
    "publisher": "Knopf",
-   "weeks": 31,
-   "list_points": 349,
+   "weeks": 32,
+   "list_points": 354,
    "best_rank": 1,
    "weeks_at_1": 7,
    "first_week": "2026-04-26",
-   "last_week": "2026-12-20",
-   "last_rank": 12,
+   "last_week": "2026-12-27",
+   "last_rank": 11,
    "rank": 3,
    "tied": false,
    "on_latest": true
@@ -3937,16 +3944,16 @@
    "title": "WHISTLER",
    "author": "Ann Patchett",
    "publisher": "Harper",
-   "weeks": 18,
-   "list_points": 198,
+   "weeks": 19,
+   "list_points": 204,
    "best_rank": 1,
    "weeks_at_1": 1,
    "first_week": "2026-06-21",
-   "last_week": "2026-10-18",
-   "last_rank": 13,
+   "last_week": "2026-12-27",
+   "last_rank": 10,
    "rank": 4,
    "tied": false,
-   "on_latest": false
+   "on_latest": true
   },
   {
    "title": "CARL'S DOOMSDAY SCENARIO",
@@ -3976,6 +3983,21 @@
    "last_rank": 13,
    "rank": 6,
    "tied": false,
+   "on_latest": false
+  },
+  {
+   "title": "DUNGEON CRAWLER CARL",
+   "author": "Matt Dinniman",
+   "publisher": "Ace",
+   "weeks": 21,
+   "list_points": 135,
+   "best_rank": 1,
+   "weeks_at_1": 1,
+   "first_week": "2026-01-04",
+   "last_week": "2026-12-27",
+   "last_rank": 4,
+   "rank": 7,
+   "tied": false,
    "on_latest": true
   },
   {
@@ -3989,7 +4011,7 @@
    "first_week": "2026-01-04",
    "last_week": "2026-04-19",
    "last_rank": 15,
-   "rank": 7,
+   "rank": 8,
    "tied": false,
    "on_latest": false
   },
@@ -4004,22 +4026,22 @@
    "first_week": "2026-01-04",
    "last_week": "2026-04-12",
    "last_rank": 11,
-   "rank": 8,
+   "rank": 9,
    "tied": false,
    "on_latest": false
   },
   {
-   "title": "DUNGEON CRAWLER CARL",
-   "author": "Matt Dinniman",
-   "publisher": "Ace",
-   "weeks": 20,
-   "list_points": 123,
-   "best_rank": 1,
-   "weeks_at_1": 1,
-   "first_week": "2026-01-04",
-   "last_week": "2026-12-20",
-   "last_rank": 7,
-   "rank": 9,
+   "title": "THE FRENCH ILLUSION",
+   "author": "John Grisham",
+   "publisher": "Doubleday",
+   "weeks": 11,
+   "list_points": 122,
+   "best_rank": 2,
+   "weeks_at_1": 0,
+   "first_week": "2026-10-18",
+   "last_week": "2026-12-27",
+   "last_rank": 5,
+   "rank": 10,
    "tied": false,
    "on_latest": true
   },
@@ -4027,28 +4049,13 @@
    "title": "THRESHING DAY",
    "author": "Rebecca Yarros",
    "publisher": "Red Tower",
-   "weeks": 10,
-   "list_points": 114,
+   "weeks": 11,
+   "list_points": 116,
    "best_rank": 1,
    "weeks_at_1": 3,
    "first_week": "2026-10-18",
-   "last_week": "2026-12-20",
-   "last_rank": 15,
-   "rank": 10,
-   "tied": false,
-   "on_latest": true
-  },
-  {
-   "title": "THE FRENCH ILLUSION",
-   "author": "John Grisham",
-   "publisher": "Doubleday",
-   "weeks": 10,
-   "list_points": 111,
-   "best_rank": 2,
-   "weeks_at_1": 0,
-   "first_week": "2026-10-18",
-   "last_week": "2026-12-20",
-   "last_rank": 6,
+   "last_week": "2026-12-27",
+   "last_rank": 14,
    "rank": 11,
    "tied": false,
    "on_latest": true
@@ -4057,14 +4064,29 @@
    "title": "A COURT OF SPLINTERED HARMONY",
    "author": "Sarah J. Maas",
    "publisher": "Bloomsbury",
-   "weeks": 6,
-   "list_points": 85,
+   "weeks": 7,
+   "list_points": 99,
    "best_rank": 1,
    "weeks_at_1": 4,
    "first_week": "2026-11-15",
-   "last_week": "2026-12-20",
-   "last_rank": 3,
+   "last_week": "2026-12-27",
+   "last_rank": 2,
    "rank": 12,
+   "tied": false,
+   "on_latest": true
+  },
+  {
+   "title": "THE WITCH",
+   "author": "Freida McFadden",
+   "publisher": "Poisoned Pen",
+   "weeks": 10,
+   "list_points": 88,
+   "best_rank": 1,
+   "weeks_at_1": 1,
+   "first_week": "2026-10-25",
+   "last_week": "2026-12-27",
+   "last_rank": 12,
+   "rank": 13,
    "tied": false,
    "on_latest": true
   },
@@ -4079,24 +4101,9 @@
    "first_week": "2026-05-24",
    "last_week": "2026-07-19",
    "last_rank": 10,
-   "rank": 13,
-   "tied": true,
+   "rank": 14,
+   "tied": false,
    "on_latest": false
-  },
-  {
-   "title": "THE WITCH",
-   "author": "Freida McFadden",
-   "publisher": "Poisoned Pen",
-   "weeks": 9,
-   "list_points": 84,
-   "best_rank": 1,
-   "weeks_at_1": 1,
-   "first_week": "2026-10-25",
-   "last_week": "2026-12-20",
-   "last_rank": 14,
-   "rank": 13,
-   "tied": true,
-   "on_latest": true
   },
   {
    "title": "THE SECRET OF SECRETS",
@@ -4189,6 +4196,21 @@
    "on_latest": false
   },
   {
+   "title": "THE PIRATE QUEEN",
+   "author": "Ariel Lawhon",
+   "publisher": "Doubleday",
+   "weeks": 11,
+   "list_points": 61,
+   "best_rank": 4,
+   "weeks_at_1": 0,
+   "first_week": "2026-09-27",
+   "last_week": "2026-12-27",
+   "last_rank": 9,
+   "rank": 21,
+   "tied": false,
+   "on_latest": true
+  },
+  {
    "title": "BRIMSTONE",
    "author": "Callie Hart",
    "publisher": "Forever",
@@ -4199,24 +4221,9 @@
    "first_week": "2026-01-04",
    "last_week": "2026-02-15",
    "last_rank": 11,
-   "rank": 21,
+   "rank": 22,
    "tied": false,
    "on_latest": false
-  },
-  {
-   "title": "THE PIRATE QUEEN",
-   "author": "Ariel Lawhon",
-   "publisher": "Doubleday",
-   "weeks": 10,
-   "list_points": 54,
-   "best_rank": 4,
-   "weeks_at_1": 0,
-   "first_week": "2026-09-27",
-   "last_week": "2026-12-20",
-   "last_rank": 11,
-   "rank": 22,
-   "tied": true,
-   "on_latest": true
   },
   {
    "title": "KIN",
@@ -4229,8 +4236,8 @@
    "first_week": "2026-03-15",
    "last_week": "2026-04-19",
    "last_rank": 11,
-   "rank": 22,
-   "tied": true,
+   "rank": 23,
+   "tied": false,
    "on_latest": false
   },
   {
@@ -4260,8 +4267,23 @@
    "last_week": "2026-07-19",
    "last_rank": 15,
    "rank": 25,
-   "tied": false,
+   "tied": true,
    "on_latest": false
+  },
+  {
+   "title": "PARTITA",
+   "author": "Barbara Kingsolver",
+   "publisher": "Harper",
+   "weeks": 7,
+   "list_points": 49,
+   "best_rank": 4,
+   "weeks_at_1": 0,
+   "first_week": "2026-10-25",
+   "last_week": "2026-12-27",
+   "last_rank": 13,
+   "rank": 25,
+   "tied": true,
+   "on_latest": true
   },
   {
    "title": "A MARRIED LITTLE CHRISTMAS",
@@ -4274,7 +4296,7 @@
    "first_week": "2026-11-08",
    "last_week": "2026-12-13",
    "last_rank": 10,
-   "rank": 26,
+   "rank": 27,
    "tied": true,
    "on_latest": false
   },
@@ -4289,24 +4311,24 @@
    "first_week": "2026-03-01",
    "last_week": "2026-03-29",
    "last_rank": 14,
-   "rank": 26,
+   "rank": 27,
    "tied": true,
    "on_latest": false
   },
   {
-   "title": "PARTITA",
-   "author": "Barbara Kingsolver",
-   "publisher": "Harper",
-   "weeks": 6,
-   "list_points": 46,
-   "best_rank": 4,
+   "title": "WHALE HARBOR",
+   "author": "Mary Beth Keane",
+   "publisher": "Scribner",
+   "weeks": 5,
+   "list_points": 47,
+   "best_rank": 3,
    "weeks_at_1": 0,
-   "first_week": "2026-10-25",
-   "last_week": "2026-11-29",
-   "last_rank": 13,
-   "rank": 28,
-   "tied": false,
-   "on_latest": false
+   "first_week": "2026-11-29",
+   "last_week": "2026-12-27",
+   "last_rank": 3,
+   "rank": 27,
+   "tied": true,
+   "on_latest": true
   },
   {
    "title": "HALF HIS AGE",
@@ -4319,7 +4341,7 @@
    "first_week": "2026-02-08",
    "last_week": "2026-03-01",
    "last_rank": 10,
-   "rank": 29,
+   "rank": 30,
    "tied": false,
    "on_latest": false
   },
@@ -4334,7 +4356,7 @@
    "first_week": "2026-01-04",
    "last_week": "2026-02-08",
    "last_rank": 11,
-   "rank": 30,
+   "rank": 31,
    "tied": false,
    "on_latest": false
   },
@@ -4349,9 +4371,24 @@
    "first_week": "2026-01-04",
    "last_week": "2026-02-01",
    "last_rank": 14,
-   "rank": 31,
+   "rank": 32,
    "tied": false,
    "on_latest": false
+  },
+  {
+   "title": "MAD MABEL",
+   "author": "Sally Hepworth",
+   "publisher": "St. Martin's",
+   "weeks": 8,
+   "list_points": 40,
+   "best_rank": 7,
+   "weeks_at_1": 0,
+   "first_week": "2026-05-10",
+   "last_week": "2026-12-27",
+   "last_rank": 7,
+   "rank": 33,
+   "tied": false,
+   "on_latest": true
   },
   {
    "title": "THE FIRST TIME I SAW HIM",
@@ -4364,7 +4401,7 @@
    "first_week": "2026-01-25",
    "last_week": "2026-02-22",
    "last_rank": 15,
-   "rank": 32,
+   "rank": 34,
    "tied": false,
    "on_latest": false
   },
@@ -4379,7 +4416,7 @@
    "first_week": "2026-03-15",
    "last_week": "2026-04-05",
    "last_rank": 13,
-   "rank": 33,
+   "rank": 35,
    "tied": true,
    "on_latest": false
   },
@@ -4394,7 +4431,7 @@
    "first_week": "2026-03-22",
    "last_week": "2026-04-19",
    "last_rank": 7,
-   "rank": 33,
+   "rank": 35,
    "tied": true,
    "on_latest": false
   },
@@ -4409,7 +4446,7 @@
    "first_week": "2026-10-11",
    "last_week": "2026-10-25",
    "last_rank": 7,
-   "rank": 33,
+   "rank": 35,
    "tied": true,
    "on_latest": false
   },
@@ -4424,7 +4461,7 @@
    "first_week": "2026-04-26",
    "last_week": "2026-05-17",
    "last_rank": 15,
-   "rank": 36,
+   "rank": 38,
    "tied": false,
    "on_latest": false
   },
@@ -4439,24 +4476,9 @@
    "first_week": "2026-06-21",
    "last_week": "2026-07-19",
    "last_rank": 11,
-   "rank": 37,
+   "rank": 39,
    "tied": true,
    "on_latest": false
-  },
-  {
-   "title": "WHALE HARBOR",
-   "author": "Mary Beth Keane",
-   "publisher": "Scribner",
-   "weeks": 4,
-   "list_points": 34,
-   "best_rank": 5,
-   "weeks_at_1": 0,
-   "first_week": "2026-11-29",
-   "last_week": "2026-12-20",
-   "last_rank": 5,
-   "rank": 37,
-   "tied": true,
-   "on_latest": true
   },
   {
    "title": "HOPE RISES",
@@ -4469,7 +4491,7 @@
    "first_week": "2026-05-03",
    "last_week": "2026-05-17",
    "last_rank": 8,
-   "rank": 37,
+   "rank": 39,
    "tied": true,
    "on_latest": false
   },
@@ -4484,9 +4506,9 @@
    "first_week": "2026-12-06",
    "last_week": "2026-12-20",
    "last_rank": 9,
-   "rank": 40,
+   "rank": 41,
    "tied": false,
-   "on_latest": true
+   "on_latest": false
   },
   {
    "title": "THE HOLLOW",
@@ -4499,24 +4521,9 @@
    "first_week": "2026-11-15",
    "last_week": "2026-11-29",
    "last_rank": 9,
-   "rank": 41,
+   "rank": 42,
    "tied": false,
    "on_latest": false
-  },
-  {
-   "title": "MAD MABEL",
-   "author": "Sally Hepworth",
-   "publisher": "St. Martin's",
-   "weeks": 7,
-   "list_points": 31,
-   "best_rank": 7,
-   "weeks_at_1": 0,
-   "first_week": "2026-05-10",
-   "last_week": "2026-12-20",
-   "last_rank": 8,
-   "rank": 42,
-   "tied": true,
-   "on_latest": true
   },
   {
    "title": "DAGGERMOUTH",
@@ -4529,8 +4536,8 @@
    "first_week": "2026-08-16",
    "last_week": "2026-08-30",
    "last_rank": 10,
-   "rank": 42,
-   "tied": true,
+   "rank": 43,
+   "tied": false,
    "on_latest": false
   },
   {
@@ -4804,6 +4811,21 @@
    "on_latest": false
   },
   {
+   "title": "PROJECT HAIL MARY",
+   "author": "Andy Weir",
+   "publisher": "Ballantine",
+   "weeks": 2,
+   "list_points": 23,
+   "best_rank": 1,
+   "weeks_at_1": 1,
+   "first_week": "2026-12-20",
+   "last_week": "2026-12-27",
+   "last_rank": 8,
+   "rank": 60,
+   "tied": true,
+   "on_latest": true
+  },
+  {
    "title": "OTHER WORLDS THAN THESE",
    "author": "Stephen King and Peter Straub",
    "publisher": "Scribner",
@@ -4814,7 +4836,7 @@
    "first_week": "2026-10-25",
    "last_week": "2026-11-01",
    "last_rank": 7,
-   "rank": 62,
+   "rank": 63,
    "tied": true,
    "on_latest": false
   },
@@ -4829,7 +4851,7 @@
    "first_week": "2026-09-06",
    "last_week": "2026-09-13",
    "last_rank": 6,
-   "rank": 62,
+   "rank": 63,
    "tied": true,
    "on_latest": false
   },
@@ -4844,7 +4866,7 @@
    "first_week": "2026-04-12",
    "last_week": "2026-09-06",
    "last_rank": 13,
-   "rank": 64,
+   "rank": 65,
    "tied": true,
    "on_latest": false
   },
@@ -4859,7 +4881,7 @@
    "first_week": "2026-03-22",
    "last_week": "2026-03-29",
    "last_rank": 9,
-   "rank": 64,
+   "rank": 65,
    "tied": true,
    "on_latest": false
   },
@@ -4874,7 +4896,7 @@
    "first_week": "2026-06-14",
    "last_week": "2026-06-21",
    "last_rank": 9,
-   "rank": 64,
+   "rank": 65,
    "tied": true,
    "on_latest": false
   },
@@ -4889,7 +4911,7 @@
    "first_week": "2026-01-04",
    "last_week": "2026-01-18",
    "last_rank": 12,
-   "rank": 67,
+   "rank": 68,
    "tied": true,
    "on_latest": false
   },
@@ -4904,7 +4926,7 @@
    "first_week": "2026-05-24",
    "last_week": "2026-05-31",
    "last_rank": 10,
-   "rank": 67,
+   "rank": 68,
    "tied": true,
    "on_latest": false
   },
@@ -4919,7 +4941,7 @@
    "first_week": "2026-10-11",
    "last_week": "2026-10-18",
    "last_rank": 10,
-   "rank": 67,
+   "rank": 68,
    "tied": true,
    "on_latest": false
   },
@@ -4934,7 +4956,7 @@
    "first_week": "2026-11-08",
    "last_week": "2026-11-22",
    "last_rank": 14,
-   "rank": 70,
+   "rank": 71,
    "tied": true,
    "on_latest": false
   },
@@ -4949,7 +4971,7 @@
    "first_week": "2026-07-12",
    "last_week": "2026-07-19",
    "last_rank": 9,
-   "rank": 70,
+   "rank": 71,
    "tied": true,
    "on_latest": false
   },
@@ -4964,7 +4986,7 @@
    "first_week": "2026-01-04",
    "last_week": "2026-02-01",
    "last_rank": 13,
-   "rank": 72,
+   "rank": 73,
    "tied": true,
    "on_latest": false
   },
@@ -4979,7 +5001,7 @@
    "first_week": "2026-11-01",
    "last_week": "2026-11-15",
    "last_rank": 14,
-   "rank": 72,
+   "rank": 73,
    "tied": true,
    "on_latest": false
   },
@@ -4994,7 +5016,7 @@
    "first_week": "2026-05-10",
    "last_week": "2026-05-24",
    "last_rank": 11,
-   "rank": 72,
+   "rank": 73,
    "tied": true,
    "on_latest": false
   },
@@ -5009,7 +5031,7 @@
    "first_week": "2026-08-02",
    "last_week": "2026-08-09",
    "last_rank": 13,
-   "rank": 72,
+   "rank": 73,
    "tied": true,
    "on_latest": false
   },
@@ -5024,7 +5046,7 @@
    "first_week": "2026-11-08",
    "last_week": "2026-11-15",
    "last_rank": 12,
-   "rank": 72,
+   "rank": 73,
    "tied": true,
    "on_latest": false
   },
@@ -5039,7 +5061,7 @@
    "first_week": "2026-11-29",
    "last_week": "2026-12-06",
    "last_rank": 11,
-   "rank": 72,
+   "rank": 73,
    "tied": true,
    "on_latest": false
   },
@@ -5054,7 +5076,7 @@
    "first_week": "2026-04-26",
    "last_week": "2026-05-03",
    "last_rank": 11,
-   "rank": 72,
+   "rank": 73,
    "tied": true,
    "on_latest": false
   },
@@ -5069,7 +5091,7 @@
    "first_week": "2026-06-14",
    "last_week": "2026-06-21",
    "last_rank": 11,
-   "rank": 72,
+   "rank": 73,
    "tied": true,
    "on_latest": false
   },
@@ -5084,7 +5106,7 @@
    "first_week": "2026-01-04",
    "last_week": "2026-01-18",
    "last_rank": 9,
-   "rank": 80,
+   "rank": 81,
    "tied": true,
    "on_latest": false
   },
@@ -5099,7 +5121,7 @@
    "first_week": "2026-06-07",
    "last_week": "2026-06-14",
    "last_rank": 12,
-   "rank": 80,
+   "rank": 81,
    "tied": true,
    "on_latest": false
   },
@@ -5114,7 +5136,7 @@
    "first_week": "2026-06-28",
    "last_week": "2026-07-05",
    "last_rank": 15,
-   "rank": 82,
+   "rank": 83,
    "tied": true,
    "on_latest": false
   },
@@ -5129,7 +5151,7 @@
    "first_week": "2026-10-04",
    "last_week": "2026-10-11",
    "last_rank": 13,
-   "rank": 82,
+   "rank": 83,
    "tied": true,
    "on_latest": false
   },
@@ -5144,7 +5166,7 @@
    "first_week": "2026-01-04",
    "last_week": "2026-01-25",
    "last_rank": 15,
-   "rank": 84,
+   "rank": 85,
    "tied": true,
    "on_latest": false
   },
@@ -5159,7 +5181,7 @@
    "first_week": "2026-11-29",
    "last_week": "2026-12-06",
    "last_rank": 15,
-   "rank": 84,
+   "rank": 85,
    "tied": true,
    "on_latest": false
   },
@@ -5174,7 +5196,7 @@
    "first_week": "2026-09-20",
    "last_week": "2026-09-27",
    "last_rank": 14,
-   "rank": 84,
+   "rank": 85,
    "tied": true,
    "on_latest": false
   },
@@ -5189,7 +5211,7 @@
    "first_week": "2026-02-08",
    "last_week": "2026-02-15",
    "last_rank": 12,
-   "rank": 84,
+   "rank": 85,
    "tied": true,
    "on_latest": false
   },
@@ -5204,7 +5226,7 @@
    "first_week": "2026-09-27",
    "last_week": "2026-09-27",
    "last_rank": 1,
-   "rank": 84,
+   "rank": 85,
    "tied": true,
    "on_latest": false
   },
@@ -5219,24 +5241,9 @@
    "first_week": "2026-10-04",
    "last_week": "2026-10-04",
    "last_rank": 1,
-   "rank": 84,
+   "rank": 85,
    "tied": true,
    "on_latest": false
-  },
-  {
-   "title": "PROJECT HAIL MARY",
-   "author": "Andy Weir",
-   "publisher": "Ballantine",
-   "weeks": 1,
-   "list_points": 15,
-   "best_rank": 1,
-   "weeks_at_1": 1,
-   "first_week": "2026-12-20",
-   "last_week": "2026-12-20",
-   "last_rank": 1,
-   "rank": 84,
-   "tied": true,
-   "on_latest": true
   },
   {
    "title": "TWELVE MONTHS",
@@ -5249,7 +5256,7 @@
    "first_week": "2026-02-08",
    "last_week": "2026-02-08",
    "last_rank": 1,
-   "rank": 84,
+   "rank": 85,
    "tied": true,
    "on_latest": false
   },
@@ -5626,7 +5633,7 @@
    "last_rank": 4,
    "rank": 106,
    "tied": true,
-   "on_latest": true
+   "on_latest": false
   },
   {
    "title": "THE THINGS WE NEVER SAY",
@@ -5944,6 +5951,21 @@
    "on_latest": false
   },
   {
+   "title": "THE FIRES OF DECEMBER",
+   "author": "Brandon Sanderson",
+   "publisher": "Tor",
+   "weeks": 1,
+   "list_points": 10,
+   "best_rank": 6,
+   "weeks_at_1": 0,
+   "first_week": "2026-12-27",
+   "last_week": "2026-12-27",
+   "last_rank": 6,
+   "rank": 134,
+   "tied": true,
+   "on_latest": true
+  },
+  {
    "title": "THE TRUE MEANING OF LOVE",
    "author": "Danielle Steel",
    "publisher": "Delacorte",
@@ -6029,7 +6051,7 @@
    "first_week": "2026-04-12",
    "last_week": "2026-10-25",
    "last_rank": 12,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6044,7 +6066,7 @@
    "first_week": "2026-03-22",
    "last_week": "2026-03-29",
    "last_rank": 15,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6059,7 +6081,7 @@
    "first_week": "2026-10-18",
    "last_week": "2026-10-18",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6074,7 +6096,7 @@
    "first_week": "2026-04-12",
    "last_week": "2026-04-12",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6089,7 +6111,7 @@
    "first_week": "2026-03-01",
    "last_week": "2026-03-01",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6104,7 +6126,7 @@
    "first_week": "2026-09-06",
    "last_week": "2026-09-06",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6119,7 +6141,7 @@
    "first_week": "2026-04-05",
    "last_week": "2026-04-05",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6134,7 +6156,7 @@
    "first_week": "2026-01-25",
    "last_week": "2026-01-25",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6149,7 +6171,7 @@
    "first_week": "2026-10-04",
    "last_week": "2026-10-04",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6164,7 +6186,7 @@
    "first_week": "2026-05-03",
    "last_week": "2026-05-03",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6179,7 +6201,7 @@
    "first_week": "2026-10-11",
    "last_week": "2026-10-11",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6194,7 +6216,7 @@
    "first_week": "2026-08-02",
    "last_week": "2026-08-02",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6209,7 +6231,7 @@
    "first_week": "2026-09-27",
    "last_week": "2026-09-27",
    "last_rank": 7,
-   "rank": 143,
+   "rank": 144,
    "tied": true,
    "on_latest": false
   },
@@ -6224,7 +6246,7 @@
    "first_week": "2026-09-06",
    "last_week": "2026-11-22",
    "last_rank": 15,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6239,7 +6261,7 @@
    "first_week": "2026-05-03",
    "last_week": "2026-05-10",
    "last_rank": 15,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6254,7 +6276,7 @@
    "first_week": "2026-10-25",
    "last_week": "2026-11-01",
    "last_rank": 15,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6269,7 +6291,7 @@
    "first_week": "2026-08-09",
    "last_week": "2026-08-09",
    "last_rank": 8,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6284,7 +6306,7 @@
    "first_week": "2026-11-22",
    "last_week": "2026-11-22",
    "last_rank": 8,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6299,7 +6321,7 @@
    "first_week": "2026-05-24",
    "last_week": "2026-05-24",
    "last_rank": 8,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6314,7 +6336,7 @@
    "first_week": "2026-10-18",
    "last_week": "2026-10-18",
    "last_rank": 8,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6329,7 +6351,7 @@
    "first_week": "2026-10-04",
    "last_week": "2026-10-04",
    "last_rank": 8,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6344,7 +6366,7 @@
    "first_week": "2026-11-08",
    "last_week": "2026-11-08",
    "last_rank": 8,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6359,7 +6381,7 @@
    "first_week": "2026-03-01",
    "last_week": "2026-03-01",
    "last_rank": 8,
-   "rank": 156,
+   "rank": 157,
    "tied": true,
    "on_latest": false
   },
@@ -6374,7 +6396,7 @@
    "first_week": "2026-07-05",
    "last_week": "2026-07-05",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6389,7 +6411,7 @@
    "first_week": "2026-09-13",
    "last_week": "2026-09-13",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6404,7 +6426,7 @@
    "first_week": "2026-10-04",
    "last_week": "2026-10-04",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6419,7 +6441,7 @@
    "first_week": "2026-08-16",
    "last_week": "2026-08-16",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6434,7 +6456,7 @@
    "first_week": "2026-10-18",
    "last_week": "2026-10-18",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6449,7 +6471,7 @@
    "first_week": "2026-03-15",
    "last_week": "2026-03-15",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6464,7 +6486,7 @@
    "first_week": "2026-04-19",
    "last_week": "2026-04-19",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6479,7 +6501,7 @@
    "first_week": "2026-09-20",
    "last_week": "2026-09-20",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6494,7 +6516,7 @@
    "first_week": "2026-04-26",
    "last_week": "2026-04-26",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6509,7 +6531,7 @@
    "first_week": "2026-09-27",
    "last_week": "2026-09-27",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6524,7 +6546,7 @@
    "first_week": "2026-05-31",
    "last_week": "2026-05-31",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6539,7 +6561,7 @@
    "first_week": "2026-06-14",
    "last_week": "2026-06-14",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6554,7 +6576,7 @@
    "first_week": "2026-04-12",
    "last_week": "2026-04-12",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6569,7 +6591,7 @@
    "first_week": "2026-08-23",
    "last_week": "2026-08-23",
    "last_rank": 9,
-   "rank": 166,
+   "rank": 167,
    "tied": true,
    "on_latest": false
   },
@@ -6584,7 +6606,7 @@
    "first_week": "2026-01-04",
    "last_week": "2026-01-25",
    "last_rank": 11,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6599,7 +6621,7 @@
    "first_week": "2026-01-04",
    "last_week": "2026-01-11",
    "last_rank": 15,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6614,7 +6636,7 @@
    "first_week": "2026-02-01",
    "last_week": "2026-03-15",
    "last_rank": 14,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6629,7 +6651,7 @@
    "first_week": "2026-08-23",
    "last_week": "2026-08-23",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6644,7 +6666,7 @@
    "first_week": "2026-02-15",
    "last_week": "2026-02-15",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6659,7 +6681,7 @@
    "first_week": "2026-05-24",
    "last_week": "2026-05-24",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6674,7 +6696,7 @@
    "first_week": "2026-06-21",
    "last_week": "2026-06-21",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6689,7 +6711,7 @@
    "first_week": "2026-02-22",
    "last_week": "2026-02-22",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6704,7 +6726,7 @@
    "first_week": "2026-05-10",
    "last_week": "2026-05-10",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6719,7 +6741,7 @@
    "first_week": "2026-08-09",
    "last_week": "2026-08-09",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6734,9 +6756,9 @@
    "first_week": "2026-12-20",
    "last_week": "2026-12-20",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
-   "on_latest": true
+   "on_latest": false
   },
   {
    "title": "THE DEVIL'S BIBLE",
@@ -6749,7 +6771,7 @@
    "first_week": "2026-03-08",
    "last_week": "2026-03-08",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6764,7 +6786,7 @@
    "first_week": "2026-04-26",
    "last_week": "2026-04-26",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6779,7 +6801,7 @@
    "first_week": "2026-08-02",
    "last_week": "2026-08-02",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6794,7 +6816,7 @@
    "first_week": "2026-06-07",
    "last_week": "2026-06-07",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6809,7 +6831,7 @@
    "first_week": "2026-04-19",
    "last_week": "2026-04-19",
    "last_rank": 10,
-   "rank": 180,
+   "rank": 181,
    "tied": true,
    "on_latest": false
   },
@@ -6824,7 +6846,7 @@
    "first_week": "2026-04-26",
    "last_week": "2026-04-26",
    "last_rank": 11,
-   "rank": 196,
+   "rank": 197,
    "tied": true,
    "on_latest": false
   },
@@ -6839,7 +6861,7 @@
    "first_week": "2026-03-15",
    "last_week": "2026-03-15",
    "last_rank": 11,
-   "rank": 196,
+   "rank": 197,
    "tied": true,
    "on_latest": false
   },
@@ -6854,7 +6876,7 @@
    "first_week": "2026-07-26",
    "last_week": "2026-07-26",
    "last_rank": 11,
-   "rank": 196,
+   "rank": 197,
    "tied": true,
    "on_latest": false
   },
@@ -6869,7 +6891,7 @@
    "first_week": "2026-03-08",
    "last_week": "2026-03-08",
    "last_rank": 11,
-   "rank": 196,
+   "rank": 197,
    "tied": true,
    "on_latest": false
   },
@@ -6884,7 +6906,7 @@
    "first_week": "2026-02-01",
    "last_week": "2026-02-01",
    "last_rank": 11,
-   "rank": 196,
+   "rank": 197,
    "tied": true,
    "on_latest": false
   },
@@ -6899,7 +6921,7 @@
    "first_week": "2026-11-01",
    "last_week": "2026-11-01",
    "last_rank": 11,
-   "rank": 196,
+   "rank": 197,
    "tied": true,
    "on_latest": false
   },
@@ -6914,7 +6936,7 @@
    "first_week": "2026-10-18",
    "last_week": "2026-10-18",
    "last_rank": 11,
-   "rank": 196,
+   "rank": 197,
    "tied": true,
    "on_latest": false
   },
@@ -6929,7 +6951,7 @@
    "first_week": "2026-08-02",
    "last_week": "2026-08-02",
    "last_rank": 11,
-   "rank": 196,
+   "rank": 197,
    "tied": true,
    "on_latest": false
   },
@@ -6944,7 +6966,7 @@
    "first_week": "2026-10-11",
    "last_week": "2026-10-11",
    "last_rank": 11,
-   "rank": 196,
+   "rank": 197,
    "tied": true,
    "on_latest": false
   },
@@ -6959,7 +6981,7 @@
    "first_week": "2026-01-11",
    "last_week": "2026-10-18",
    "last_rank": 15,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -6974,7 +6996,7 @@
    "first_week": "2026-01-04",
    "last_week": "2026-01-11",
    "last_rank": 14,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -6989,7 +7011,7 @@
    "first_week": "2026-12-06",
    "last_week": "2026-12-06",
    "last_rank": 12,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -7004,7 +7026,7 @@
    "first_week": "2026-06-28",
    "last_week": "2026-06-28",
    "last_rank": 12,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -7019,7 +7041,7 @@
    "first_week": "2026-02-22",
    "last_week": "2026-02-22",
    "last_rank": 12,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -7034,7 +7056,7 @@
    "first_week": "2026-07-26",
    "last_week": "2026-07-26",
    "last_rank": 12,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -7049,7 +7071,7 @@
    "first_week": "2026-05-10",
    "last_week": "2026-05-10",
    "last_rank": 12,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -7064,7 +7086,7 @@
    "first_week": "2026-01-25",
    "last_week": "2026-01-25",
    "last_rank": 12,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -7079,7 +7101,7 @@
    "first_week": "2026-10-11",
    "last_week": "2026-10-11",
    "last_rank": 12,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -7094,7 +7116,7 @@
    "first_week": "2026-03-08",
    "last_week": "2026-03-08",
    "last_rank": 12,
-   "rank": 205,
+   "rank": 206,
    "tied": true,
    "on_latest": false
   },
@@ -7109,7 +7131,7 @@
    "first_week": "2026-11-01",
    "last_week": "2026-11-01",
    "last_rank": 13,
-   "rank": 215,
+   "rank": 216,
    "tied": true,
    "on_latest": false
   },
@@ -7124,7 +7146,7 @@
    "first_week": "2026-02-22",
    "last_week": "2026-02-22",
    "last_rank": 13,
-   "rank": 215,
+   "rank": 216,
    "tied": true,
    "on_latest": false
   },
@@ -7139,7 +7161,7 @@
    "first_week": "2026-02-08",
    "last_week": "2026-02-08",
    "last_rank": 13,
-   "rank": 215,
+   "rank": 216,
    "tied": true,
    "on_latest": false
   },
@@ -7154,7 +7176,7 @@
    "first_week": "2026-11-22",
    "last_week": "2026-11-22",
    "last_rank": 13,
-   "rank": 215,
+   "rank": 216,
    "tied": true,
    "on_latest": false
   },
@@ -7169,7 +7191,7 @@
    "first_week": "2026-01-25",
    "last_week": "2026-01-25",
    "last_rank": 13,
-   "rank": 215,
+   "rank": 216,
    "tied": true,
    "on_latest": false
   },
@@ -7184,7 +7206,7 @@
    "first_week": "2026-04-26",
    "last_week": "2026-04-26",
    "last_rank": 13,
-   "rank": 215,
+   "rank": 216,
    "tied": true,
    "on_latest": false
   },
@@ -7199,7 +7221,7 @@
    "first_week": "2026-03-29",
    "last_week": "2026-03-29",
    "last_rank": 13,
-   "rank": 215,
+   "rank": 216,
    "tied": true,
    "on_latest": false
   },
@@ -7214,7 +7236,7 @@
    "first_week": "2026-05-24",
    "last_week": "2026-05-24",
    "last_rank": 13,
-   "rank": 215,
+   "rank": 216,
    "tied": true,
    "on_latest": false
   },
@@ -7229,7 +7251,7 @@
    "first_week": "2026-05-17",
    "last_week": "2026-05-17",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7244,7 +7266,7 @@
    "first_week": "2026-04-26",
    "last_week": "2026-04-26",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7259,7 +7281,7 @@
    "first_week": "2026-01-18",
    "last_week": "2026-01-18",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7274,7 +7296,7 @@
    "first_week": "2026-08-23",
    "last_week": "2026-08-23",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7289,7 +7311,7 @@
    "first_week": "2026-06-14",
    "last_week": "2026-06-14",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7304,7 +7326,7 @@
    "first_week": "2026-07-12",
    "last_week": "2026-07-12",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7319,7 +7341,7 @@
    "first_week": "2026-10-25",
    "last_week": "2026-10-25",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7334,7 +7356,7 @@
    "first_week": "2026-06-28",
    "last_week": "2026-06-28",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7349,7 +7371,7 @@
    "first_week": "2026-03-22",
    "last_week": "2026-03-22",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7364,7 +7386,7 @@
    "first_week": "2026-04-12",
    "last_week": "2026-04-12",
    "last_rank": 14,
-   "rank": 223,
+   "rank": 224,
    "tied": true,
    "on_latest": false
   },
@@ -7379,7 +7401,7 @@
    "first_week": "2026-05-03",
    "last_week": "2026-05-03",
    "last_rank": 15,
-   "rank": 233,
+   "rank": 234,
    "tied": true,
    "on_latest": false
   },
@@ -7394,7 +7416,7 @@
    "first_week": "2026-07-26",
    "last_week": "2026-07-26",
    "last_rank": 15,
-   "rank": 233,
+   "rank": 234,
    "tied": true,
    "on_latest": false
   },
@@ -7409,7 +7431,7 @@
    "first_week": "2026-11-08",
    "last_week": "2026-11-08",
    "last_rank": 15,
-   "rank": 233,
+   "rank": 234,
    "tied": true,
    "on_latest": false
   },
@@ -7424,7 +7446,7 @@
    "first_week": "2026-01-18",
    "last_week": "2026-01-18",
    "last_rank": 15,
-   "rank": 233,
+   "rank": 234,
    "tied": true,
    "on_latest": false
   },
@@ -7439,7 +7461,7 @@
    "first_week": "2026-11-15",
    "last_week": "2026-11-15",
    "last_rank": 15,
-   "rank": 233,
+   "rank": 234,
    "tied": true,
    "on_latest": false
   },
@@ -7454,7 +7476,7 @@
    "first_week": "2026-12-13",
    "last_week": "2026-12-13",
    "last_rank": 15,
-   "rank": 233,
+   "rank": 234,
    "tied": true,
    "on_latest": false
   },
@@ -7469,7 +7491,7 @@
    "first_week": "2026-03-15",
    "last_week": "2026-03-15",
    "last_rank": 15,
-   "rank": 233,
+   "rank": 234,
    "tied": true,
    "on_latest": false
   },
@@ -7484,7 +7506,7 @@
    "first_week": "2026-10-25",
    "last_week": "2026-10-25",
    "last_rank": 15,
-   "rank": 233,
+   "rank": 234,
    "tied": true,
    "on_latest": false
   },
@@ -7499,7 +7521,7 @@
    "first_week": "2026-03-22",
    "last_week": "2026-03-22",
    "last_rank": 15,
-   "rank": 233,
+   "rank": 234,
    "tied": true,
    "on_latest": false
   }
@@ -10901,6 +10923,77 @@
     },
     {
      "publisher": "Red Tower",
+     "list_points": 1,
+     "cumulative": 1
+    }
+   ]
+  },
+  {
+   "published_date": "2026-12-27",
+   "publishers": 13,
+   "rows": [
+    {
+     "publisher": "Doubleday",
+     "list_points": 18,
+     "cumulative": 13
+    },
+    {
+     "publisher": "Spiegel & Grau",
+     "list_points": 15,
+     "cumulative": 12
+    },
+    {
+     "publisher": "Bloomsbury",
+     "list_points": 14,
+     "cumulative": 11
+    },
+    {
+     "publisher": "Scribner",
+     "list_points": 13,
+     "cumulative": 10
+    },
+    {
+     "publisher": "Ace",
+     "list_points": 12,
+     "cumulative": 9
+    },
+    {
+     "publisher": "Tor",
+     "list_points": 10,
+     "cumulative": 8
+    },
+    {
+     "publisher": "St. Martin's",
+     "list_points": 9,
+     "cumulative": 6
+    },
+    {
+     "publisher": "Harper",
+     "list_points": 9,
+     "cumulative": 6
+    },
+    {
+     "publisher": "Ballantine",
+     "list_points": 8,
+     "cumulative": 5
+    },
+    {
+     "publisher": "Knopf",
+     "list_points": 5,
+     "cumulative": 4
+    },
+    {
+     "publisher": "Poisoned Pen",
+     "list_points": 4,
+     "cumulative": 3
+    },
+    {
+     "publisher": "Red Tower",
+     "list_points": 2,
+     "cumulative": 2
+    },
+    {
+     "publisher": "Crown",
      "list_points": 1,
      "cumulative": 1
     }
